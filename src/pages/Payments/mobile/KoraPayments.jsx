@@ -222,7 +222,7 @@ export default function KoraPayments({ setUserData }) {
       .substr(2, 9)}`;
 
     const paymentOptions = {
-      key: "pk_live_jq6VWUDumbyq2yF8kfkkAtbEzQf4yium2nPc3ekW",
+      key: import.meta.env.KORA_PUBLIC_KEY,
       reference: reference,
       amount: amountToPay,
       currency: countryConfig.currency,
