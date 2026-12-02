@@ -188,7 +188,7 @@ export default function KoraPaymentsV1({ setUserData }) {
         {
           method: "POST",
           headers: {
-            Authorization: `Bearer ${import.meta.env.KORA_SECRET_KEY}`,
+            Authorization: `Bearer ${import.meta.env.VITE_KORA_SECRET_KEY}`,
             "Content-Type": "application/json",
           },
           body: JSON.stringify(paymentData),
